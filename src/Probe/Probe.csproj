@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>AudioDefaultSync.Probe</AssemblyName>
+    <RootNamespace>AudioDefaultSync.Probe</RootNamespace>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>false</SelfContained>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <InvariantGlobalization>true</InvariantGlobalization>
+  </PropertyGroup>
+
+  <!-- The probe shares the app's interop declarations verbatim, so that what it
+       verifies is exactly what ships. -->
+  <ItemGroup>
+    <Compile Include="..\AudioDefaultSync\Interop\*.cs" Link="Interop\%(Filename)%(Extension)" />
+  </ItemGroup>
+
+</Project>
