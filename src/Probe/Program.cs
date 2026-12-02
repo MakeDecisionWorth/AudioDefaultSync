@@ -6,8 +6,7 @@ namespace AudioDefaultSync.Probe;
 
 /// <summary>
 /// Diagnostic tool. Verifies the COM interop independently of the tray app and
-/// doubles as the "print the current device for all three roles" utility the
-/// acceptance tests call for.
+/// doubles as a quick way to print the current device for every flow and role.
 ///
 ///   list      -- endpoints plus the current default for every flow x role
 ///   listen    -- print IMMNotificationClient events until Enter is pressed

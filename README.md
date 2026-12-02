@@ -72,7 +72,7 @@ dotnet run --project src/Probe -- diag       # 逐一測試 PolicyConfig 的 CLS
 dotnet run --project src/Probe -- selftest   # 實際切換通訊裝置再還原，驗證 vtable 正確
 ```
 
-驗收測試 1–2 可以用 `defaults` 取代目視檢查 `mmsys.cpl`。
+要確認同步結果，可以用 `defaults` 取代目視檢查 `mmsys.cpl`。
 
 ---
 
